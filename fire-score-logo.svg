@@ -1,0 +1,79 @@
+<svg width="600" height="600" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="40" x2="520" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1F5CDB"/>
+      <stop offset="0.5" stop-color="#34AFFF"/>
+      <stop offset="1" stop-color="#1AB46E"/>
+    </linearGradient>
+    <radialGradient id="mist" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(300 520) rotate(90) scale(180 360)">
+      <stop offset="0" stop-color="#78FFD6" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#78FFD6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="160" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2E6FF4"/>
+      <stop offset="1" stop-color="#1B45AE"/>
+    </linearGradient>
+    <linearGradient id="flameOuter" x1="250" y1="110" x2="395" y2="395" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFB23D"/>
+      <stop offset="0.55" stop-color="#FF6B1A"/>
+      <stop offset="1" stop-color="#FF2F24"/>
+    </linearGradient>
+    <linearGradient id="flameInner" x1="270" y1="175" x2="350" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF7A2F"/>
+      <stop offset="1" stop-color="#FF2C1C"/>
+    </linearGradient>
+    <linearGradient id="flameCore" x1="240" y1="220" x2="315" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE96C"/>
+      <stop offset="1" stop-color="#FFB100"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="204" y1="373" x2="347" y2="231" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF0A8"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="shadow" x="60" y="70" width="480" height="430" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0A2D84" flood-opacity="0.35"/>
+    </filter>
+    <filter id="textShadow" x="65" y="388" width="470" height="110" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#003E9A" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="600" rx="32" fill="url(#bg)"/>
+  <rect width="600" height="600" rx="32" fill="url(#mist)"/>
+
+  <g opacity="0.92">
+    <rect x="78" y="334" width="40" height="64" fill="url(#bar)"/>
+    <rect x="124" y="298" width="47" height="100" fill="url(#bar)"/>
+    <rect x="387" y="224" width="34" height="174" fill="url(#bar)"/>
+    <rect x="427" y="188" width="47" height="210" fill="url(#bar)"/>
+  </g>
+
+  <path d="M58 398C117 310 220 257 331 257C422 257 499 292 548 347V398H58Z" fill="#1F59D5" opacity="0.58"/>
+  <path d="M74 401C151 330 254 293 360 300C423 304 486 327 531 365V398H74V401Z" fill="none" stroke="#62D4FF" stroke-width="12" stroke-linecap="round" opacity="0.8"/>
+  <path d="M149 486C198 518 284 532 367 523C444 515 505 486 535 445V533H149V486Z" fill="#1A74D5" opacity="0.16"/>
+
+  <circle cx="209" cy="153" r="16" fill="#FFC531"/>
+  <path d="M209 122L213 139H205L209 122Z" fill="#FFE36E"/>
+  <path d="M209 184L205 167H213L209 184Z" fill="#FFE36E"/>
+  <path d="M178 153L195 149V157L178 153Z" fill="#FFE36E"/>
+  <path d="M240 153L223 157V149L240 153Z" fill="#FFE36E"/>
+  <path d="M189 132L201 145L194 149L189 132Z" fill="#FFE36E"/>
+  <path d="M229 174L217 161L224 157L229 174Z" fill="#FFE36E"/>
+  <path d="M189 174L194 157L201 161L189 174Z" fill="#FFE36E"/>
+  <path d="M229 132L224 149L217 145L229 132Z" fill="#FFE36E"/>
+
+  <path d="M404 127L411 147L431 154L411 161L404 181L397 161L377 154L397 147L404 127Z" fill="#F6FBFF"/>
+
+  <g filter="url(#shadow)">
+    <path d="M315 104C348 141 358 188 341 226C384 204 394 161 388 134C433 176 451 224 447 270C444 314 418 356 374 383C330 410 270 409 225 379C179 347 160 293 174 245C185 209 202 190 220 171C211 222 231 262 260 283C241 239 246 184 279 145C294 127 307 115 315 104Z" fill="url(#flameOuter)"/>
+    <path d="M305 157C331 186 336 228 321 255C353 240 367 211 366 184C394 210 408 244 405 277C402 316 377 349 341 368C304 387 257 383 224 358C191 334 177 294 187 259C196 226 212 204 221 193C220 231 234 261 257 282C251 235 268 191 305 157Z" fill="url(#flameInner)"/>
+    <path d="M221 205C230 253 247 285 285 310C267 328 258 347 261 365C274 391 307 401 334 390C356 381 369 357 367 334C390 365 373 399 349 417C318 441 264 440 231 412C195 383 182 334 190 294C198 259 210 227 221 205Z" fill="url(#flameCore)"/>
+    <path d="M270 289L299 268L337 305L329 271L365 241L368 243L373 282L340 319L300 309L281 339L270 335L250 361L228 348L262 307L270 289Z" fill="url(#arrow)"/>
+    <path d="M367 240L312 218L325 247L367 240Z" fill="#FFF8D0"/>
+  </g>
+
+  <g filter="url(#textShadow)">
+    <text x="93" y="455" fill="#F8F8FA" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">FIRE</text>
+    <text x="292" y="455" fill="#B9F07F" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Score</text>
+  </g>
+</svg>
